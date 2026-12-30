@@ -90,6 +90,8 @@ Read more at [omarchy.org](https://omarchy.org).
 
 [hyprwhspr](https://github.com/goodroot/hyprwhspr) - Native speech-to-text for Arch / Omarchy.
 
+[Omacloud](https://github.com/ferdousbhai/omacloud) - MIT-licensed encrypted iCloud alternative for Omarchy on plain restic: backup, file and dotfiles sync, 30-day versions, machine restore, remote MCP, and a browser reader ([omacloud.computer](https://omacloud.computer)).
+
 [Omarchy Cleaner](https://github.com/maxart/omarchy-cleaner) - An interactive shell script to remove unwanted default applications and webapps from Omarchy installations with a clean, visual interface.
 
 [OMA Clipboard Manager](https://github.com/YuriRCosta/oma-clipmanager) - A beautiful and efficient clipboard manager for Hyprland with image preview support using kitty, fzf, and cliphist.
