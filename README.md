@@ -68,6 +68,10 @@ Read more at [omarchy.org](https://omarchy.org).
 
 [FocusD](https://github.com/BibekBhusal0/focusd) - A terminal pomodoro timer with daemon, waybar integration, and interactive TUI.
 
+[For you](https://github.com/ferdousbhai/for-you) - Apache-2.0 local AI chief of staff for Omarchy across mail, chats, calendar, and GitHub. Filters noise in the bar with a 774 MiB CPU model, queues 1-click actions with undo, and wakes coding agents on real events ([ferdousbhai.com/for-you](https://ferdousbhai.com/for-you)).
+
+[Ghost](https://github.com/ferdousbhai/ghost) - Apache-2.0 local personal AI assistant for Omarchy with a themed GTK4 prompt bar, CLI, and bar widget over local mail, chats, calendar, notes, photos, and files, running local models or your existing AI subscriptions ([ferdousbhai.com/ghost](https://ferdousbhai.com/ghost)).
+
 [Jot](https://github.com/bjarneo/omarchy-jot) - Jot, a single-purpose tool for capturing a thought before it disappears.
 
 [omado](https://github.com/ejuro/omado) - A fast, minimal todo application built specifically for Omarchy. Both GUI and CLI interfaces.
